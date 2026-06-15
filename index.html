@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gabriel Aneid - Wikipédia</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f6f6f6;
+    color:#202122;
+}
+
+.header{
+    background:white;
+    border-bottom:1px solid #a2a9b1;
+    padding:10px 20px;
+}
+
+.searchbar input{
+    width:100%;
+    padding:6px;
+    border:1px solid #aaa;
+}
+
+.page{
+    display:flex;
+    max-width:1200px;
+    margin:auto;
+}
+
+.article{
+    flex:1;
+    background:white;
+    margin:20px;
+    padding:20px;
+    border:1px solid #a2a9b1;
+}
+
+.toc{
+    background:#f8f9fa;
+    border:1px solid #aaa;
+    padding:10px;
+    margin-bottom:15px;
+}
+
+.infobox{
+    width:300px;
+    background:white;
+    border:1px solid #a2a9b1;
+    margin:20px 0;
+}
+
+.infobox-title{
+    text-align:center;
+    font-weight:bold;
+    padding:10px;
+    background:#f2f2f2;
+}
+
+.infobox img{
+    width:100%;
+    cursor:pointer;
+}
+
+.section{
+    border:1px solid #ddd;
+    margin-bottom:10px;
+}
+
+.section h2{
+    margin:0;
+    padding:10px;
+    background:#f8f9fa;
+    cursor:pointer;
+}
+
+.section-content{
+    display:none;
+    padding:10px;
+}
+
+.section.active .section-content{
+    display:block;
+}
+
+.quiz{
+    margin-top:20px;
+    padding:15px;
+    border:1px dashed #aaa;
+    background:#fafafa;
+}
+
+button{
+    margin:5px;
+    padding:8px;
+    cursor:pointer;
+}
+
+#lightbox{
+    display:none;
+    position:fixed;
+    top:0;left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.8);
+    justify-content:center;
+    align-items:center;
+}
+
+#lightbox img{
+    max-width:90%;
+    max-height:90%;
+}
+
+@media(max-width:900px){
+    .page{flex-direction:column;}
+    .infobox{width:auto;margin:20px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>Wikipédia</h1>
+<div class="searchbar">
+<input placeholder="Rechercher sur Wikipédia...">
+</div>
+</div>
+
+<div class="page">
+
+<!-- INFOBOX -->
+<div class="infobox">
+<div class="infobox-title">Gabriel Aneid</div>
+<img src="maestro.png" id="portrait">
+
+<table>
+<tr><td>Né(e)</td><td>13 Juin 2008</td></tr>
+<tr><td>Connu(e) pour</td><td>Trucs de musique</td></tr>
+<tr><td>Surnom</td><td>El Maestro</td></tr>
+</table>
+</div>
+
+<!-- ARTICLE -->
+<div class="article">
+
+<h1>Gabriel Aneid</h1>
+<p><i>Depuis Wikipédia, l’encyclopédie libre (totalement réelle)</i></p>
+
+<div class="toc">
+<b>Sommaire</b>
+<ul>
+<li>Début de vie</li>
+<li>Habitat naturel</li>
+<li>Voicelines fréquentes</li>
+<li>Contributions à la société</li>
+<li>Trivia</li>
+</ul>
+</div>
+
+<b>Gabriel</b> est un individu de l'espèce des Ours Kodiak (Ursus arctos middendorffi) largement documentée, connue pour sa grande gentillesse et ses grand talents musicaux.
+<p>
+</p>
+
+<!-- EARLY LIFE -->
+<div class="section">
+<h2 onclick="toggle(this)">Début de vie ▼</h2>
+<div class="section-content">
+    Né dans des circonstances mystérieuses, Gabriel Aneid venu au monde ayant la taille d'un ours adulte. A ce jour, il reste un mystere comment il fut possible qu'il sorte du ventre de sa mère sans mettre sa vie en danger.
+    Dès son plus jeune âge, après avoir été jeté dans un conservatoire, ce qui semble avoir été une bonne décision, il montra des signes d'une forte oreille musicale, bien plus que ce que l'esprit humain pourrait naturellement comprendre.
+<p>
+</p>
+</div>
+</div>
+
+<!-- HABITAT -->
+<div class="section">
+<h2 onclick="toggle(this)">Habitat naturel ▼</h2>
+<div class="section-content">
+<ul>
+<li>Conservatoire</li>
+<li>Sagesse Brasilia</li>
+<li>Restaurants</li>
+<li>Eglise</li>
+</ul>
+</div>
+</div>
+
+<!-- VOICELINES -->
+<div class="section">
+<h2 onclick="toggle(this)">Voicelines fréquentes▼</h2>
+<div class="section-content">
+<ul>
+<li>« Leh 3atoul ana, leh ana ?? »</li>
+<li>« Enta mayyit. »</li>
+<li>« Brooo »</li>
+<li>« Fiyye efham lech X ? »</li>
+</ul>
+</div>
+</div>
+
+<!-- CONTRIBUTIONS -->
+<div class="section">
+<h2 onclick="toggle(this)">Contributions à la société ▼</h2>
+<div class="section-content">
+<ul>
+<li>Augmentation de la masse de la Terre de 50% depuis qu'il existe</li>
+<li>Cause principale de la forte augmentation de la famine dans le monde</li>
+<li>A rendu à lui tout seul Mozart, Beethoven et Bach obsoletes</li>
+</ul>
+</div>
+</div>
+
+<!-- TRIVIA -->
+<div class="section">
+<h2 onclick="toggle(this)">Anecdotes ▼</h2>
+<div class="section-content">
+    <li>3ando passion kbire la accord el Fa Dièse majeure avec 9ème et 13ème ajouté</li>
+<ul>
+<li>Hala2 da2no lyom : kenit ghalta kbire</li>
+<li>Sawwi2 golf kart</li>
+</ul>
+</div>
+</div>
+
+<!-- QUIZ -->
+<h2>🧠 Quiz</h2>
+<div class="quiz">
+
+<div id="quizBox"></div>
+<p id="result"></p>
+
+</div>
+
+</div>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="closeLightbox()">
+<img id="lightbox-img">
+</div>
+
+<script>
+
+const quizData = [
+{
+q:"Gabriel est le plus connu comme étant quoi ?",
+a:["El Maestro","Deb","Li byenshel","All of the above"],
+correct:3
+},
+{
+q:"Que ce passe t-il quand Gabriel essaye d'être sérieux ?",
+a:["Tout le monde le respecte soudainement","Ca fini en fou rire","Ca dure au moins 5 min"],
+correct:1
+},
+{
+q:"Quel age a Gabriel ?",
+a:["18","11","40","Probablement tout en même temps"],
+correct:3
+},
+{
+q:"Que ce que Gabriel veut dire lorsqu'il dit qu'il arrive dans 5 minutes ?",
+a:["Il est déjà là","Il arrive dans 45 minute","Il est en train de se doucher","Il ne viendra probablement même pas"],
+correct:0
+}
+];
+
+let score=0;
+let answered=Array(quizData.length).fill(false);
+
+const box=document.getElementById("quizBox");
+
+quizData.forEach((item,i)=>{
+    let html=`<p>${i+1}. ${item.q}</p>`;
+    item.a.forEach((ans,j)=>{
+        html+=`<button onclick="answer(${i},${j===item.correct})">${ans}</button>`;
+    });
+    box.innerHTML+=html;
+});
+
+function answer(i,correct){
+    if(!answered[i]){
+        if(correct) score++;
+        answered[i]=true;
+    }
+
+    if(answered.every(v=>v)){
+        let msg="";
+        if(score==4) msg="Ami légendaire 💯";
+        else if(score==3) msg="Très bon ami 😎";
+        else if(score==2) msg="Tu le connais un peu 😂";
+        else msg="Tu le connais vraiment ? 😭";
+
+        document.getElementById("result").innerHTML=
+        `Score : ${score}/${quizData.length}<br>${msg}`;
+    } else {
+        document.getElementById("result").innerText=
+        `Score : ${score}/${quizData.length}`;
+    }
+}
+
+function toggle(el){
+    el.parentElement.classList.toggle("active");
+}
+
+document.getElementById("portrait").onclick=function(){
+    document.getElementById("lightbox").style.display="flex";
+    document.getElementById("lightbox-img").src=this.src;
+};
+
+function closeLightbox(){
+    document.getElementById("lightbox").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
